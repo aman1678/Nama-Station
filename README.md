@@ -76,5 +76,5 @@ npm run preview
 └── package.json
 ```
 
---
+---
 Disclaimer: Copilot was used under my supervision in the development of this application.
