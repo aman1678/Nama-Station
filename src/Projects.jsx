@@ -7,31 +7,37 @@ import { FaGithub } from 'react-icons/fa'
 
 function Project() {
     return(
-        <section id="projects">
-            <h2 className="projects-header">Cool Stuff I Built &#9786;</h2>
+        <section id="projects" className="section projects-section">
+            <div className="section-heading projects-heading">
+                <div>
+                    <p className="eyebrow"><span></span> Selected work</p>
+                    <h2>Projects</h2>
+                </div>
+                <h3>More on <a href="https://github.com/aman1678" target="_blank" rel="noreferrer">GitHub <FaGithub/></a></h3>
+            </div>
             <div className="project-cards">
-                <a href="https://github.com/ibrahimahmd/Newtonian-Two-Body-Problem-Simulation" target="_blank">
+                <a href="https://github.com/ibrahimahmd/Newtonian-Two-Body-Problem-Simulation" target="_blank" rel="noreferrer">
                     <Card 
                         title="Gravitational Simulation Engine" 
                         description="Stack: Python, NumPy, Pygame" 
                         image={gravSimPic}
                     />
                 </a>
-                <a href="https://github.com/aman1678/Driew" target="_blank">
+                <a href="https://github.com/aman1678/Driew" target="_blank" rel="noreferrer">
                     <Card 
                         title="Driew: A Pakistani drama review platform" 
                         description="Stack: Python, Flask, TypeScript, React, Node.js, Vercel, SQLite"
                         image={driewPic}
                     />
                 </a>
-                <a href="https://github.com/aman1678/Cowboy-Apocalypse" target="_blank">
+                <a href="https://github.com/aman1678/Cowboy-Apocalypse" target="_blank" rel="noreferrer">
                     <Card 
                         title="Cowboy Apocalypse" 
                         description="Stack: Python, Pygame"
                         image={cowbowApocPic}
                     />
                 </a>
-                <a href="https://github.com/aman1678/Nama-Station" target="_blank">
+                <a href="https://github.com/aman1678/Nama-Station" target="_blank" rel="noreferrer">
                     <Card 
                         title="This Page: Nama Station!" 
                         description="Stack: React, JavaScript, Vercel"
@@ -39,7 +45,6 @@ function Project() {
                     />
                 </a>
             </div>
-            <h3 className="projects-header">Check out more on my <a href="https://github.com/aman1678">github</a> <FaGithub/></h3>
         </section>
     );
 }

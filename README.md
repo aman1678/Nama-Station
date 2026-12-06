@@ -1,23 +1,80 @@
 # Nama Station
 
-Hello traveler! My name is Aman and here is where you may find the developer details of my intergallactic station. Check out my official page by [clicking here](https://nama-station.vercel.app/).
+A personal portfolio for Aman Ahmed, built around a clean, space-inspired visual
+language. The site introduces Aman, highlights selected software and physics
+projects, embeds his resume, and provides a direct contact form.
 
-## Some Context
+**Live site:** [nama-station.vercel.app](https://nama-station.vercel.app/)
 
-**Why build a portfolio?**
+## Highlights
 
-The main reason is to easily present some information about myself and the things I have worked on. Also like all project building, I thought this would be a good learning experience.
+- Responsive single-page portfolio built with React and Vite
+- Project cards for full-stack, simulation, and game development work
+- About section covering Aman’s physics background and development interests
+- Embedded downloadable resume
+- EmailJS-powered contact form
+- GitHub, LinkedIn, and Instagram links
+- Accessible navigation and reduced-motion support
 
+## Featured projects
 
-**Why sci-fi theme?**
+- **Gravitational Simulation Engine** - A Newtonian two-body orbit simulation built with Python, NumPy, and Pygame
+- **Driew** - A Pakistani drama review platform built with Python, Flask, React, TypeScript, SQLite, and Vercel
+- **Cowboy Apocalypse** - A Python and Pygame game project
+- **Nama Station** - This React portfolio, deployed with Vercel
 
-Since my background is in physics, I really find "universe-y" related things interesting. Other than that, I just think it's cool and cozy—I mean, who doesn't like the idea of chilling in the middle of the universe? :)
+## Tech stack
 
-**Tech Stack?**
+- React 19
+- Vite 8
+- JavaScript / JSX
+- CSS
+- EmailJS
+- react-icons
+- Vercel
 
-Since this is a simple frotend application, I mainly used **React.js, Node.js, and Vite** to build this project. Deployed with **Vercel**.
+## Local development
 
-## File Structure
+Requirements: Node.js and npm.
 
-A general overview of the project structure.
+```bash
+npm install
+npm run dev
+```
 
+Create a production build with:
+
+```bash
+npm run build
+```
+
+Preview the built site locally with:
+
+```bash
+npm run preview
+```
+
+## Project structure
+
+```text
+.
+├── public/                 # Public static assets
+├── src/
+│   ├── assets/             # Images and resume PDF
+│   ├── About.jsx
+│   ├── App.jsx
+│   ├── Card.jsx
+│   ├── Contact.jsx
+│   ├── Footer.jsx
+│   ├── Header.jsx
+│   ├── Home.jsx
+│   ├── Projects.jsx
+│   ├── Resume.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+└── package.json
+```
+
+--
+Disclaimer: Copilot was used under my supervision in the development of this application.

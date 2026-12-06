@@ -1,9 +1,15 @@
-import resume from './assets/AmanAhmedResumeMSWE (6).pdf'
+import resume from './assets/AmanAhmedResumeTestEng.pdf'
 function Resume() {
     return(
-        <section id="resume">
+        <section id="resume" className="section resume-section">
             <div className="resume-pdf">
-                <h2>Resume</h2>
+                <div className="resume-heading">
+                    <div className="section-heading">
+                        <p className="eyebrow"><span></span> Experience</p>
+                        <h2>Resume</h2>
+                    </div>
+                    <a className="button button-secondary" href={resume} download>Download PDF</a>
+                </div>
                 <iframe
                 src= {resume}
                 width="100%"

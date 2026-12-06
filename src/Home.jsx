@@ -1,14 +1,25 @@
 
 function Home() {
     return(
-        <section id="home">
-            <div className="home-body">
-                <h2>Welcome</h2>
-                <p>
-                    Hello Traveler! My name is Aman, and welcome to Nama Station. 
-                    Here you may rest, recover, and refuel for your vast journey through the cosmos.
-                    In the meantime, feel free to look around and learn more about me!
+        <section id="home" className="hero">
+            <div className="hero-copy">
+                <p className="eyebrow"><span></span> Welcome, traveler</p>
+                <h1>Building thoughtful software at the edge of <em>curiosity.</em></h1>
+                <p className="hero-description">
+                    I'm Aman Ahmed, a physics graduate and software developer focused on
+                    full-stack applications, numerical simulations, and solving difficult problems.
                 </p>
+                <div className="hero-actions">
+                    <a className="button button-primary" href="#projects">Explore projects</a>
+                    <a className="button button-secondary" href="#contact">Get in touch</a>
+                </div>
+            </div>
+            <div className="hero-orbit" aria-hidden="true">
+                <div className="orbit-ring orbit-ring-one"></div>
+                <div className="orbit-ring orbit-ring-two"></div>
+                <div className="orbit-core">A</div>
+                <div className="orbit-dot orbit-dot-one"></div>
+                <div className="orbit-dot orbit-dot-two"></div>
             </div>
         </section>
     );

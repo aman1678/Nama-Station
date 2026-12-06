@@ -38,14 +38,18 @@ function Form() {
     return(
         <div className="contact-form">
             <form ref={formRef} onSubmit={sendEmail}>
-                <label>Name</label>
-                <input type="text" name="name" required/>
-
-                <label>Email</label>
-                <input type="email" name="email" required/>
-
-                <label>Message</label>
-                <textarea name="message" rows="5" required/>
+                <div className="form-field">
+                    <label htmlFor="name">Name</label>
+                    <input id="name" type="text" name="name" placeholder="Your name" required/>
+                </div>
+                <div className="form-field">
+                    <label htmlFor="email">Email</label>
+                    <input id="email" type="email" name="email" placeholder="you@example.com" required/>
+                </div>
+                <div className="form-field message-field">
+                    <label htmlFor="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="What would you like to discuss?" required/>
+                </div>
 
                 <button type="submit" disabled={isSending}>
                     {isSending ? "Sending..." : "Send Message"}
@@ -58,12 +62,14 @@ function Form() {
 }
 
 function Contact() {
-
     return(
-        <section id="contact">
+        <section id="contact" className="section contact-section">
             <div className="contact-body">
-                <h2>Want to reach out?</h2>
-                <p>Feel free to shoot me a message below!</p>
+                <div className="section-heading">
+                    <p className="eyebrow"><span></span> Contact</p>
+                    <h2>Let's build something.</h2>
+                </div>
+                <p className="contact-intro">Have a question, opportunity, or idea? Send a message and I'll get back to you.</p>
                 <Form/>
             </div>    
         </section>    

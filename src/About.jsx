@@ -2,31 +2,38 @@ import profilePic from './assets/pictureofAman.jpg'
 
 function About() {
     return (
-        <section id="about">
-            <img src={profilePic} alt="profile picture" className="profile-img"/>
-            <div className="intro-body">
-                <h2>Who is Aman?</h2>
-                <p>
-                    I am a person who loves math, physics, and computer science related things. 
-                    Which basically just means I enjoy building things and solving problems.
-                    I studied physics at the University of California, San Diego
-                    (Go Tritons!) and received my B.S. from there in June of 2025. Since then, 
-                    I have embarked on a vast adventure of post-grad life. 
-                </p>
-                <p>
-                    These days, most of my building happens in Python and TypeScript. I have built
-                    full-stack web apps with React, Flask, and SQLite, including a platform I developed
-                    as a freelancer for a UCSD startup and Driew, a site for sharing reviews and discussions
-                    about Pakistani dramas. On the physics side, I wrote a real-time gravitational simulation
-                    engine that uses NumPy and numerical integration to model orbits, and I spent a good
-                    amount of time hunting down the numerical drift that crept into my trajectories.
-                    Turns out the universe is much better at conserving energy than my first draft was.
-                </p>
-                <p>
-                    When I want to take a break from technology, I enjoy spending time outside. Some of the things I enjoy 
-                    are walking, hiking, playing basketball, or simply looking at nature. I believe it is important to 
-                    take time to rewind in this ever so accelerating universe. A calm mind is a strong one.
-                </p>
+        <section id="about" className="section about-section">
+            <div className="section-heading">
+                <p className="eyebrow"><span></span> About</p>
+                <h2>Science-minded.<br/>Build-focused.</h2>
+            </div>
+            <div className="about-grid">
+                <div className="profile-frame">
+                    <img src={profilePic} alt="Aman Ahmed" className="profile-img"/>
+                    <div className="profile-caption">
+                        <span>UC San Diego</span>
+                        <strong>B.S. Physics · 2025</strong>
+                    </div>
+                </div>
+                <div className="intro-body">
+                    <p className="lead">
+                        I'm Aman, a developer who enjoys turning complex ideas into useful,
+                        approachable software.
+                    </p>
+                    <p>
+                        I studied physics at UC San Diego, where a love of mathematical
+                        reasoning grew into a love for computer science and problem-solving.
+                    </p>
+                    <p>
+                        My work spans Python and TypeScript: from React and Flask applications
+                        to NumPy-based orbital simulations and Pygame projects. I care about
+                        clean implementations, measurable results, and learning why things work.
+                    </p>
+                    <p>
+                        Away from the keyboard, you'll usually find me outside—walking, hiking,
+                        playing basketball, or taking a moment to enjoy nature.
+                    </p>
+                </div>
             </div>
         </section>
     );
